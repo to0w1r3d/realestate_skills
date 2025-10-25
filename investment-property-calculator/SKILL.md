@@ -1,5 +1,5 @@
 ---
-name: Investment Property Calculator
+name: investment-property-calculator
 description: Comprehensive investment analysis tool for calculating ROI, cap rates, cash flow projections, and deal evaluation for rental properties
 ---
 

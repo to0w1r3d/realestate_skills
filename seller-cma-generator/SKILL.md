@@ -1,5 +1,5 @@
 ---
-name: Seller CMA Generator
+name: seller-cma-generator
 description: Professional Comparative Market Analysis tool for pricing strategy, market positioning, and seller consultation with data-driven insights
 ---
 

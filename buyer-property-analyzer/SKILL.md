@@ -1,5 +1,5 @@
 ---
-name: Buyer Property Analyzer
+name: buyer-property-analyzer
 description: Comprehensive property analysis and buyer guidance system for evaluating listings, calculating affordability, and making informed purchase decisions
 ---
 
