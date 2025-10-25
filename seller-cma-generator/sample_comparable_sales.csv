@@ -1,0 +1,13 @@
+address,bedrooms,bathrooms,square_feet,lot_size_acres,year_built,sale_price,sale_date,days_on_market,condition,upgrades
+123 Oak Street,4,2.0,2150,0.22,1998,485000,2024-09-15,45,average,"updated_kitchen"
+789 Pine Drive,4,2.5,2300,0.28,1992,510000,2024-10-01,18,good,"updated_kitchen|updated_bathrooms|hardwood_floors"
+321 Elm Court,3,2.0,2100,0.25,1997,465000,2024-08-20,62,fair,""
+555 Birch Lane,3,2.0,1950,0.20,2000,445000,2024-09-05,38,average,"new_roof"
+888 Cedar Way,4,3.0,2400,0.30,1995,525000,2024-09-28,12,excellent,"updated_kitchen|updated_bathrooms|new_roof|hardwood_floors"
+234 Willow Road,3,2.0,2050,0.23,1996,458000,2024-08-10,55,good,"updated_kitchen"
+567 Spruce Avenue,4,2.5,2350,0.27,1990,498000,2024-09-20,28,good,"updated_bathrooms|new_hvac"
+890 Aspen Court,3,2.0,2000,0.21,2001,440000,2024-08-05,70,average,""
+112 Redwood Drive,4,2.0,2250,0.26,1994,490000,2024-10-05,22,good,"updated_kitchen|new_roof"
+445 Sycamore Lane,3,2.5,2180,0.24,1999,475000,2024-09-12,48,average,"updated_bathrooms"
+667 Magnolia Street,4,2.0,2200,0.25,1997,482000,2024-08-25,50,good,"updated_kitchen|hardwood_floors"
+778 Hickory Place,3,2.0,1980,0.22,2002,452000,2024-09-18,42,average,"new_roof"
