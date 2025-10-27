@@ -1,0 +1,21 @@
+improvement_name,category,estimated_cost_low,estimated_cost_high,typical_roi_percentage,impact_score,time_to_complete_days,priority_level
+Fresh interior paint (whole house),paint,2000,5000,300,9,5,high
+Minor kitchen update,kitchen,3000,8000,70,8,10,high
+Major kitchen remodel,kitchen,20000,50000,60,9,30,medium
+Bathroom refresh,bathroom,5000,12000,75,7,7,medium
+Full bathroom remodel,bathroom,15000,30000,65,8,21,low
+New carpet throughout,flooring,2500,6000,70,6,3,medium
+Hardwood floor refinish,flooring,3000,8000,80,7,5,medium
+Landscaping and curb appeal,curb_appeal,2000,8000,150,8,3,high
+Professional staging (3 months),staging,3000,8000,200,9,2,medium
+Fresh exterior paint,paint,3000,7000,90,8,7,high
+Roof replacement,critical_repair,8000,20000,85,7,14,critical
+HVAC replacement,mechanical,5000,12000,60,5,3,critical
+Window replacement,mechanical,8000,15000,70,6,21,low
+Light fixture updates,cosmetic,500,2000,120,6,2,medium
+Cabinet hardware replacement,cosmetic,200,600,200,5,1,low
+Pressure washing exterior,curb_appeal,200,500,250,7,1,high
+Deep professional cleaning,cosmetic,300,800,400,8,1,critical
+Decluttering and organization,staging,0,500,500,9,3,critical
+Front door replacement,curb_appeal,800,2500,100,7,2,high
+Garage door replacement,curb_appeal,1500,4000,95,6,3,medium

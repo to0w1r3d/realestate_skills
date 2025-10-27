@@ -1,0 +1,104 @@
+[
+  {
+    "scenario": "Cash vs. Higher Financed Offer",
+    "list_price": 485000,
+    "offers": [
+      {
+        "offer_id": "Cash Offer - Quick Close",
+        "purchase_price": 475000,
+        "earnest_money": 10000,
+        "down_payment_percent": 1.0,
+        "loan_type": "cash",
+        "inspection_period_days": 7,
+        "appraisal_contingency": false,
+        "financing_contingency": false,
+        "home_sale_contingency": false,
+        "closing_days": 14,
+        "seller_closing_cost_credit": 0,
+        "repair_credit": 0,
+        "as_is_clause": true,
+        "pre_approval_quality": "strong",
+        "proof_of_funds": true
+      },
+      {
+        "offer_id": "Conventional - Higher Price",
+        "purchase_price": 490000,
+        "earnest_money": 5000,
+        "down_payment_percent": 0.20,
+        "loan_type": "conventional",
+        "inspection_period_days": 10,
+        "appraisal_contingency": true,
+        "financing_contingency": true,
+        "home_sale_contingency": false,
+        "closing_days": 45,
+        "seller_closing_cost_credit": 5000,
+        "repair_credit": 0,
+        "as_is_clause": false,
+        "pre_approval_quality": "strong",
+        "proof_of_funds": false
+      }
+    ]
+  },
+  {
+    "scenario": "Multiple Offer Situation - 5 Offers",
+    "list_price": 399000,
+    "offers": [
+      {
+        "offer_id": "Offer 1",
+        "purchase_price": 425000,
+        "down_payment_percent": 0.10,
+        "loan_type": "conventional",
+        "closing_days": 30
+      },
+      {
+        "offer_id": "Offer 2",
+        "purchase_price": 410000,
+        "down_payment_percent": 0.20,
+        "loan_type": "conventional",
+        "closing_days": 45
+      },
+      {
+        "offer_id": "Offer 3",
+        "purchase_price": 415000,
+        "down_payment_percent": 1.0,
+        "loan_type": "cash",
+        "closing_days": 21
+      },
+      {
+        "offer_id": "Offer 4",
+        "purchase_price": 405000,
+        "down_payment_percent": 0.035,
+        "loan_type": "fha",
+        "closing_days": 45
+      },
+      {
+        "offer_id": "Offer 5",
+        "purchase_price": 420000,
+        "down_payment_percent": 0.15,
+        "loan_type": "conventional",
+        "closing_days": 30
+      }
+    ]
+  },
+  {
+    "scenario": "Weak Offer - Needs Counter",
+    "list_price": 525000,
+    "offer": {
+      "offer_id": "Low Offer with Concessions",
+      "purchase_price": 485000,
+      "earnest_money": 5000,
+      "down_payment_percent": 0.05,
+      "loan_type": "fha",
+      "inspection_period_days": 17,
+      "appraisal_contingency": true,
+      "financing_contingency": true,
+      "home_sale_contingency": false,
+      "closing_days": 60,
+      "seller_closing_cost_credit": 10000,
+      "repair_credit": 3000,
+      "as_is_clause": false,
+      "pre_approval_quality": "standard",
+      "proof_of_funds": false
+    }
+  }
+]

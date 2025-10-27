@@ -1,0 +1,112 @@
+[
+  {
+    "listing_name": "Craftsman Bungalow - Historic Downtown",
+    "bedrooms": 3,
+    "bathrooms": 2.0,
+    "square_feet": 1850,
+    "price": 485000,
+    "property_type": "single_family",
+    "year_built": 1925,
+    "style": "craftsman bungalow",
+    "neighborhood": "Historic Downtown",
+    "key_features": [
+      "Hardwood floors throughout",
+      "Chef's kitchen with marble counters",
+      "Original craftsman details",
+      "Private backyard with mature trees"
+    ],
+    "location_benefits": [
+      "Walkable to downtown shops",
+      "Top-rated elementary school",
+      "Park across street"
+    ],
+    "recent_updates": [
+      "Fully renovated kitchen (2023)",
+      "Updated bathrooms",
+      "New roof (2022)"
+    ]
+  },
+  {
+    "listing_name": "Modern Downtown Condo",
+    "bedrooms": 2,
+    "bathrooms": 2.0,
+    "square_feet": 1100,
+    "price": 350000,
+    "property_type": "condo",
+    "year_built": 2018,
+    "style": "modern",
+    "neighborhood": "Downtown District",
+    "key_features": [
+      "Floor-to-ceiling windows",
+      "Open concept layout",
+      "In-unit washer/dryer",
+      "Private balcony with city views"
+    ],
+    "location_benefits": [
+      "Walk to restaurants and entertainment",
+      "Public transit access",
+      "Rooftop amenities"
+    ],
+    "recent_updates": [
+      "Recently painted",
+      "New appliances"
+    ]
+  },
+  {
+    "listing_name": "Luxury Estate - Gated Community",
+    "bedrooms": 5,
+    "bathrooms": 4.5,
+    "square_feet": 4200,
+    "price": 1200000,
+    "property_type": "luxury",
+    "year_built": 2020,
+    "style": "modern farmhouse",
+    "neighborhood": "Riverside Estates",
+    "key_features": [
+      "Gourmet chef's kitchen",
+      "Resort-style pool and spa",
+      "Smart home automation",
+      "Home theater",
+      "Wine cellar"
+    ],
+    "location_benefits": [
+      "Gated community",
+      "Award-winning schools",
+      "Golf course views",
+      "Private lake access"
+    ],
+    "recent_updates": [
+      "Built in 2020",
+      "Never lived in",
+      "Premium upgrades throughout"
+    ]
+  },
+  {
+    "listing_name": "Family Home - Top Schools",
+    "bedrooms": 4,
+    "bathrooms": 2.5,
+    "square_feet": 2400,
+    "price": 525000,
+    "property_type": "single_family",
+    "year_built": 2005,
+    "style": "traditional",
+    "neighborhood": "Westlake",
+    "key_features": [
+      "Open floor plan",
+      "Large backyard",
+      "Two-car garage",
+      "Home office space"
+    ],
+    "location_benefits": [
+      "Top-rated school district (9/10)",
+      "Safe family neighborhood",
+      "Parks and playgrounds nearby",
+      "Community pool"
+    ],
+    "recent_updates": [
+      "New HVAC (2022)",
+      "Updated master bathroom",
+      "Fresh paint throughout"
+    ]
+  }
+]
